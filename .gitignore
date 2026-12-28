@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+/archives/
+.env
+.env.*
+!.env.example
+settings.json
+settings.local.json
+settings.local.*
+igloo-settings.json
+.igloo-user/
